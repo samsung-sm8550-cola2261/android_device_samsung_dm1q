@@ -27,3 +27,5 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=samsung/dm1qxxx/dm1q:13/TP1A.220624.014/S911BXXS8DYG5:user/release-keys \
     DeviceProduct=dm1q \
     SystemName=dm1q
+
+TARGET_HAS_UDFPS := true
